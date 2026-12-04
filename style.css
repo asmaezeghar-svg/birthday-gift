@@ -1,0 +1,402 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    position: relative;
+    overflow-x: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #fff1f4,
+        #fce0e9,
+        #f9dce8
+    );
+
+    font-family: 'Quicksand', sans-serif;
+    color: #89566c;
+}
+
+/* Main Birthday Card */
+
+.birthday-card {
+    width: 100%;
+    max-width: 850px;
+    min-height: 560px;
+    padding: 55px 30px;
+    background: rgba(255, 253, 253, 0.96);
+    border: 1px solid #f1d6df;
+    border-radius: 35px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    animation: cardAppear 1s ease;
+    box-shadow: 0 15px 45px rgba(181, 112, 139, 0.12);
+    box-shadow: 0 15px 45px rgba(180, 100, 130, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Top Decorations */
+
+
+.small-title {
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: #b9859a;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Birthday Title */
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 65px);
+    color: #c87999;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 500;
+    color: #96647a;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #a68b97;
+    max-width: 500px;
+    margin-bottom: 38px;
+}
+
+/* Surprise Button */
+
+button {
+    background: #d58ba8;
+    color: white;
+    border: none;
+    padding: 17px 42px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(194, 119, 151, 0.2);
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #bd6f91;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(194, 119, 151, 0.3);
+}
+
+/* Surprise Message */
+
+#surprise {
+    margin-top: 25px;
+    max-width: 500px;
+    line-height: 1.9;
+    color: #bd6f91;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 45px;
+    color: #b9859a;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+}
+
+/* Floating Decorations */
+
+/* Clean and elegant decorations */
+
+.top-decoration,
+.floating-decor {
+    display: none;
+}
+
+.tulip {
+    display: inline-block;
+    font-size: 22px;
+    margin-left: 5px;
+    vertical-align: middle;
+    animation: tulipMove 2s ease-in-out infinite;
+}
+
+@keyframes tulipMove {
+    0%, 100% {
+        transform: rotate(-5deg);
+    }
+
+    50% {
+        transform: rotate(8deg);
+    }
+}
+.hidden {
+    display: none;
+}
+
+#letter-section {
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Birthday Letter Design */
+
+.letter-content {
+    width: 100%;
+    max-width: 550px;
+    margin: 30px auto 0;
+    padding: 30px;
+    background: #fff3f6;
+    border: 1px solid #f1d5df;
+    border-radius: 22px;
+    text-align: left;
+    line-height: 2;
+    color: #95677b;
+    font-size: 16px;
+}
+
+.letter-content p {
+    margin-bottom: 20px;
+}
+
+.letter-content h3 {
+    margin-top: 25px;
+    text-align: center;
+    color: #c87999;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+#letter-section {
+    width: 100%;
+    animation: fadeIn 1s ease;
+}
+
+#letter-section h1 {
+    font-size: 42px;
+}
+
+#letter-section h2 {
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .letter-content {
+        padding: 20px;
+        font-size: 14px;
+    }
+}
+.back-button {
+    margin-top: 25px;
+    background: transparent;
+    color: #bd7895;
+    border: 1px solid #dca5b9;
+    padding: 12px 28px;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.back-button:hover {
+    background: #fce8ef;
+    color: #a65d7d;
+}
+.hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.hearts span {
+    position: absolute;
+    bottom: -40px;
+    color: #d98ba5;
+    font-size: 45px;
+    font-weight: bold;
+    opacity: 0;
+    animation: floatHearts 8s linear infinite;
+}
+
+.hearts span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.hearts span:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.hearts span:nth-child(3) {
+    left: 50%;
+    animation-delay: 4s;
+}
+
+.hearts span:nth-child(4) {
+    left: 70%;
+    animation-delay: 1s;
+}
+
+.hearts span:nth-child(5) {
+    left: 90%;
+    animation-delay: 3s;
+}
+
+@keyframes floatHearts {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(180deg);
+        opacity: 0;
+    }
+}
+.hearts span:nth-child(2) {
+    font-size: 55px;
+}
+
+.hearts span:nth-child(3) {
+    font-size: 38px;
+}
+
+.hearts span:nth-child(4) {
+    font-size: 50px;
+}
+
+.hearts span:nth-child(5) {
+    font-size: 42px;
+}
+button {
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 5px 15px rgba(217, 139, 165, 0.3);
+}
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.card-divider {
+    color: #d98ba5;
+    font-size: 14px;
+    margin-top: 25px;
+    opacity: 0.8;
+    letter-spacing: 3px;
+}
+.birthday-video {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+}
+
+.birthday-video video {
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    border-radius: 15px;
+    display: block;
+    background: #f8dce5;
+}
+.birthday-video p {
+    color: #8f3d5c;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+#song-section button {
+    background: #d98ba5;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#song-section button:hover {
+    background: #c87994;
+    transform: scale(1.05);
+}
+#song-section button {
+    margin: 10px;
+}
+
+#song-section {
+    text-align: center;
+}
+.confetti {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 15px;
+    border-radius: 3px;
+    z-index: 9999;
+    pointer-events: none;
+    animation: confettiFall 4s linear forwards;
+}
+
+@keyframes confettiFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}

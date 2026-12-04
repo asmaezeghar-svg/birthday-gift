@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Happy Birthday 💗</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="hearts">
+            <span>♡</span>
+            <span>♡</span>
+            <span>♡</span>
+            <span>♡</span>
+            <span>♡</span>
+        </div>
+
+        <div class="floating-decor flower">🌸</div>
+        <div class="floating-decor heart">♡</div>
+        <div class="floating-decor butterfly">🦋</div>
+        <div class="floating-decor tulip">🌷</div>
+
+        <main class="birthday-card">
+            
+
+            <div class="top-decoration"></div>
+
+            <p class="small-title">A LITTLE WORLD MADE FOR YOU</p>
+
+            <h1>Happy Birthday!</h1>
+
+            <h2>To my favorite girl ♡</h2>
+
+            <p class="description">
+                Today is your special day,
+                and I made something just for you.
+            </p>
+
+            <button onclick="showSurprise()">
+                Open Your Surprise ♡
+            </button>
+
+            <section id="letter-section" class="hidden">
+
+                <p class="small-title">A SPECIAL MESSAGE FOR YOU</p>
+
+                <h1>A Letter For You ♡</h1>
+
+                <h2>To my beautiful friend 🌷</h2>
+
+                
+                <div class="letter-content">
+
+                    <p>My dearest friend, 💗</p>
+
+                    <p>
+                        Happy Birthday to someone who makes life
+                        more beautiful just by being in it.
+                    </p>
+
+                    <p>
+                        I hope your days are filled with laughter,
+                        your heart with happiness, and your life
+                        with endless beautiful moments.
+                    </p>
+
+                    <p>
+                        You deserve all the love, success and
+                        happiness in the world.
+                    </p>
+
+                    <p>
+                    Never forget how special you are.
+                    I am so lucky to have you in my life.
+                    </p>
+
+                    <h3>With all my love, always 🌷</h3>
+
+                </div>
+                <button onclick="showVideo()">
+                     🎵 Play Birthday Song
+                </button>
+               
+                <button class="back-button" onclick="goBack()">
+                    ← Back to Birthday
+                </button>
+            </section>
+            <section id="song-section" class="hidden">
+                <audio id="birthday-music" loop>
+                    <source src="music/birthday-song.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="toggleMusic()" id="music-button">
+    ♫ Play Music
+</button>
+
+            <p class="small-title">A SPECIAL SONG FOR YOU 🎵</p>
+
+                <h1>Happy Birthday! 🎂</h1>
+
+                <h2>This Song Is Just For You ♡</h2>
+
+                <div class="birthday-video" id="birthday-video">
+                    <video controls>
+                        <source src="videos/birthday.mp4" type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+                </div>
+
+                <button onclick="goBackToLetter()">
+                ← Back to Your Letter
+                </button>
+                <button onclick="goHome()">
+                    ♡ Back to Home
+                </button>
+            </section>
+
+            <footer>
+            Made with love, just for you
+            <span class="tulip">🌷</span>
+            <div class="card-divider">♡ ───────── ♡</div>
+
+        </footer>
+
+        </main>
+        
+        <script src="script.js"></script>
+
+    </body>
+
+
+</html>
